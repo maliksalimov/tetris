@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div class="logo-container">
+    <h1 class="tetris-text-logo">
+        <span class="t1">T</span><span class="e">E</span><span class="t2">T</span><span class="r">R</span><span class="i">I</span><span class="s">S</span>
+    </h1>
+    </div>
+
+        <div class="horizontal-panel">
+            <h2>Next</h2>
+            <canvas id="next-canvas" width="480" height="80"></canvas>
+        </div>
+        
+        <div class="main-section">
+            <div class="panel left-panel">
+                <h2>Hold</h2>
+                <canvas id="hold-canvas" width="100" height="100"></canvas>
+                <div id="stats">
+                    <p>Score <span><span id="score-val">0</span></span></p>
+                    <p>Level <span><span id="level-val">1</span></span></p>
+                    <p>Lines <span><span id="lines-val">0</span></span></p>
+                </div>
+            </div>
+            <div class="panel center-panel">
+                <canvas id="canvas"></canvas>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="btn-hold">Hold (C)</button>
+            <button id="btn-left">Left (←)</button>
+            <button id="btn-rotate">Rotate (↑)</button>
+            <button id="btn-right">Right (→)</button>
+            <button id="btn-down">Down (↓)</button>
+            <button id="btn-drop">Drop (Space)</button>
+        </div>
+    </div>
+
+    <footer>
+        Tetris © 1985~2026 Tetris Holding. Tetris logos, Tetris theme song and Tetriminos are trademarks of Tetris Holding. The Tetris trade dress is owned by Tetris Holding. Licensed to The Tetris Company. Tetris Game Design by Alexey Pajitnov. Tetris Logo Design by Roger Dean. All Rights Reserved.
+    </footer>
+
+    <audio id="bg-music" loop src="audio/korobeiniki.mp3"></audio>
+    <audio id="sound-move" src="audio/move.mp3"></audio>
+    <audio id="sound-rotate" src="audio/rotate.mp3"></audio>
+    <audio id="sound-drop" src="audio/drop.mp3"></audio>
+    <audio id="sound-clear" src="audio/clear.mp3"></audio>
+    <audio id="sound-gameover" src="audio/gameover.mp3"></audio>
+
+    <script src="my_tetris.js"></script>
+</body>
+</html>
